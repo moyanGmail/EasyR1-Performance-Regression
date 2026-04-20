@@ -1,0 +1,5 @@
+# examples/config.yaml
+# File from commit 098931530606d22f867fd121b1dcb3225a43661f
+# This file was modified in the data proto fix commit.
+# Changes: 2 additions, 2 deletions (4 total changes)
+# Investigation target: configuration-related performance regressions
